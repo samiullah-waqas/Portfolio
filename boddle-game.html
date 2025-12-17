@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="origin">
+    <title>Boddle Learning Game | Samiullah Waqas</title>
+    <meta name="description" content="In-depth look at the Boddle Learning Game project development.">
+
+    <!-- Google Fonts: Orbitron & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sami.</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#projects" class="nav-link">Work</a></li>
+                <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="index.html#contact" class="btn btn-primary nav-btn">Let's Talk</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="min-height: 60vh; padding-top: 100px;">
+        <div class="container hero-container" style="flex-direction: column; text-align: center;">
+            <div class="hero-content" style="width: 100%; max-width: 800px; margin: 0 auto;">
+                <a href="index.html#projects" class="btn btn-secondary fade-in"
+                    style="margin-bottom: 2rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <span>←</span> Back to Projects
+                </a>
+                <br>
+                <span class="eyebrow fade-in">Selected Project</span>
+                <h1 class="hero-title fade-in delay-1">Boddle Learning<br><span class="highlight">Game</span></h1>
+                <p class="hero-subtitle fade-in delay-2">A 3D educational adventure scaling to millions of students.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Details Section -->
+    <section class="about" style="padding-top: 2rem;">
+        <div class="container">
+            <div class="project-detail-layout" style="display: grid; grid-template-columns: 1fr; gap: 4rem;">
+
+                <!-- Main Video Embed -->
+                <div class="project-hero-image reveal" style="text-align: center;">
+                    <div
+                        style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid rgba(255, 215, 0, 0.1);">
+                        <iframe src="https://www.youtube-nocookie.com/embed/ydMyOhq1lR0?rel=0"
+                            title="Boddle Learning Game"
+                            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="project-info reveal delay-1" style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    <h2 class="section-title">Project Overview</h2>
+                    <p style="margin-bottom: 2rem;">
+                        Boddle Learning is an interactive 3D educational game designed for K-6 students that transforms
+                        traditional learning into an engaging adventure. The platform combines arcade-style gameplay
+                        with adaptive learning technology to help students master math and English language arts skills.
+                    </p>
+                    <p style="margin-bottom: 2rem;">
+                        As a key Unity Developer on this project, I was responsible for the full-cycle development of
+                        core game loops, from initial prototyping to final deployment on WebGL and Mobile platforms
+                        requiring rigorous performance optimization and scalable architecture.
+                    </p>
+
+                    <!-- Platform Links -->
+                    <div class="project-links" style="margin-bottom: 3rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="https://play.boddlelearning.com/" target="_blank" class="btn btn-primary">
+                            <span style="font-size: 1.2rem; vertical-align: middle; margin-right: 5px;">🌐</span> Play
+                            WebGL
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.boddle.learning&pcampaignid=web_share"
+                            target="_blank" class="btn btn-secondary">
+                            <span style="font-size: 1.2rem; vertical-align: middle; margin-right: 5px;">🤖</span>
+                            Android
+                        </a>
+                        <a href="https://apps.apple.com/us/app/boddle/id1520367760" target="_blank"
+                            class="btn btn-secondary">
+                            <span style="font-size: 1.2rem; vertical-align: middle; margin-right: 5px;">🍎</span> iOS
+                        </a>
+                    </div>
+                    <!-- Responsibilities -->
+                    <div class="project-info reveal delay-1"
+                        style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                        <h2 class="section-title">Technical Contributions</h2>
+                        <ul class="custom-list" style="list-style: none; padding-left: 0;">
+                            <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                                <strong>Core Gameplay & Retention:</strong> Revitalized the arcade game loop with
+                                adaptive learning mechanics, significantly boosting player retention.
+                            </li>
+                            <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                                <strong>Real-Time Multiplayer Systems:</strong> Engineered low-latency PvP and racer
+                                mechanics, ensuring responsive state synchronization for competitive gameplay.
+                            </li>
+                            <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                                <strong>Performance & Asset Optimization:</strong> Implemented Addressable Asset
+                                Management and critical optimizations, drastically reducing build size and load times.
+                            </li>
+                            <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                                <strong>Pipeline Automation:</strong> Developed item automation pipelines that
+                                streamlined content production and improved workflow efficiency.
+                            </li>
+                            <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                                <strong>UX & Polish:</strong> Drove end-to-end UX enhancements and fluid animations,
+                                creating an intuitive experience for young learners.
+                            </li>
+                            <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                                <strong>VFX & Technical Art:</strong> Created custom shaders and visual effects to
+                                enhance 3D aesthetics and establish a unique visual identity.
+                            </li>
+                            <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                                <strong>Test Automation Strategy:</strong> Spearheaded the GameDriver automated testing
+                                framework implementation, reducing QA cycles and increasing deployment confidence.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="project-features reveal delay-2" style="max-width: 800px; margin: 0 auto;">
+                        <h2 class="section-title">Key Features</h2>
+                        <div class="skills-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+
+                            <div class="skill-card">
+                                <div class="skill-icon">🎮</div>
+                                <h3>Arcade Mechanics</h3>
+                                <p class="skill-desc">Implemented fun, responsive mini-games like 'Boddle Blast' and
+                                    'Hot
+                                    Hoops' that reward learning progress.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">👕</div>
+                                <h3>Customization</h3>
+                                <p class="skill-desc">Built a robust character customization system with thousands of
+                                    unlockable 3D items and outfits.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">🎒</div>
+                                <h3>Inventory System</h3>
+                                <p class="skill-desc">Engineered a scalable inventory and shop system integrated with
+                                    backend APIs for real-time item management.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">⚡</div>
+                                <h3>Optimization</h3>
+                                <p class="skill-desc">Optimized 3D assets and code using Addressables and object pooling
+                                    to
+                                    ensure smooth 60fps performance on mobile + web.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">👥</div>
+                                <h3>Multiplayer</h3>
+                                <p class="skill-desc">Real-time PvP battles and racing games where students compete to
+                                    test their knowledge in a fun environment.</p>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">🧠</div>
+                                <h3>Quiz Mode</h3>
+                                <p class="skill-desc">Adaptive learning quizzes that adjust to each student's skill
+                                    level to provide a personalized educational path.</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Samiullah Waqas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/background.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

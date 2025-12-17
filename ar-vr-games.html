@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="origin">
+    <title>AR/VR Development | Samiullah Waqas</title>
+    <meta name="description"
+        content="Showcase of AR and VR development projects including Boddle AR Battle and VR Cricket.">
+
+    <!-- Google Fonts: Orbitron & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Sami.</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#projects" class="nav-link">Work</a></li>
+                <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="index.html#contact" class="btn btn-primary nav-btn">Let's Talk</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" style="min-height: 50vh; padding-top: 100px;">
+        <div class="container hero-container" style="flex-direction: column; text-align: center;">
+            <div class="hero-content" style="width: 100%; max-width: 800px; margin: 0 auto;">
+                <a href="index.html#projects" class="btn btn-secondary fade-in"
+                    style="margin-bottom: 2rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <span>←</span> Back to Projects
+                </a>
+                <br>
+                <span class="eyebrow fade-in">Specialized Portfolio</span>
+                <h1 class="hero-title fade-in delay-1">AR/VR<br><span class="highlight">Development</span></h1>
+                <p class="hero-subtitle fade-in delay-2">Immersive experiences bridging the virtual and physical worlds.
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project 1: Multiplayer AR Puzzle Battle -->
+    <section class="about" style="padding-top: 2rem;">
+        <div class="container">
+            <div class="project-detail-layout" style="display: grid; grid-template-columns: 1fr; gap: 4rem;">
+
+
+
+
+                <div class="project-info reveal delay-1" style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    <h2 class="section-title" style="display: flex; align-items: center; gap: 10px;">
+                        <span>⚔️</span> Multiplayer AR Puzzle Battle
+                    </h2>
+                    <p style="margin-bottom: 2rem;">
+                        This feature introduces the platform's first real-time, competitive player-versus-player (PvP)
+                        learning game mode, transforming academic practice into dynamic pet battles.
+                    </p>
+
+                    <div class="project-hero-image reveal" style="margin-bottom: 2rem;">
+                        <div
+                            style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid rgba(255, 215, 0, 0.1);">
+                            <iframe src="https://www.youtube.com/embed/-FOL0_y59U4" title="Multiplayer AR Puzzle Battle"
+                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem; font-family: 'Orbitron', sans-serif;">
+                        Key Highlights</h3>
+                    <ul class="custom-list" style="list-style: none; padding-left: 0;">
+                        <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                            <strong>Gamified Learning Loop:</strong> Players must correctly answer curriculum-aligned
+                            math/English questions to earn turns and power their attacks.
+                        </li>
+                        <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                            <strong>Puzzle Combat:</strong> Battles are determined by a time-based puzzle-matching
+                            mechanic, where the longest match deals the most damage.
+                        </li>
+                        <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                            <strong>Augmented Reality (AR):</strong> Features an exclusive AR mode that uses the device
+                            camera to place the pet battle and UI into the player's real-world environment, enhancing
+                            engagement.
+                        </li>
+                    </ul>
+
+                    <p style="margin-top: 2rem;">
+                        <strong>Purpose:</strong> Successfully drives student engagement by making academic review
+                        competitive and social.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="container">
+        <hr style="border: 0; border-top: 1px solid rgba(255, 215, 0, 0.1); margin: 4rem 0;">
+    </div>
+
+    <!-- Project 2: VR Cricket Game -->
+    <section class="about" style="padding-bottom: 4rem;">
+        <div class="container">
+            <div class="project-detail-layout" style="display: grid; grid-template-columns: 1fr; gap: 4rem;">
+
+
+
+
+                <div class="project-info reveal delay-1" style="max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    <h2 class="section-title">VR Cricket Game</h2>
+                    <p style="margin-bottom: 2rem;">
+                        A VR application to provide a realistic cricket batting experience utilizing VR Oculus.
+                    </p>
+
+                    <div class="project-hero-image reveal" style="margin-bottom: 2rem;">
+                        <div
+                            style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid rgba(255, 215, 0, 0.1);">
+                            <iframe src="https://www.youtube.com/embed/BwTfXyZvA0E" title="VR Cricket Game"
+                                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem; font-family: 'Orbitron', sans-serif;">
+                        Key Features</h3>
+                    <ul class="custom-list" style="list-style: none; padding-left: 0;">
+                        <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                            Developed a virtual cricket batting environment utilizing VR technology, allowing real-world
+                            conditions to be simulated.
+                        </li>
+                        <li style="margin-bottom: 1.5rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--primary-color);">•</span>
+                            Implemented performance statistics tracking for players and administrative management of
+                            testing conditions.
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Samiullah Waqas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/background.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

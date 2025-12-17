@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samiullah Waqas | Portfolio</title>
+    <meta name="description" content="Portfolio of Samiullah Waqas - Creative Developer & Problem Solver.">
+
+    <!-- Google Fonts: Orbitron & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Sami.</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Work</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="btn btn-primary nav-btn">Let's Talk</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="eyebrow fade-in">Hello, I'm</span>
+                <h1 class="hero-title fade-in delay-1">Samiullah<br><span class="highlight">Waqas</span></h1>
+                <p class="hero-subtitle fade-in delay-2">Goal-oriented Unity Developer specializing in scalable 3D/2D
+                    games, multiplayer systems, and performance optimization.</p>
+                <div class="hero-actions fade-in delay-3">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in delay-2">
+                <!-- Eager load hero image as it is above the fold -->
+                <img src="assets/hero-3d.png" alt="3D Game Dev Workspace" class="hero-3d-model" loading="eager">
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-glow"></div>
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>I am a Unity Developer with a strong track record of managing the full software development
+                        lifecycle — from initial concept and development from scratch to final deployment. I am
+                        dedicated to applying industry best practices, including SOLID principles, clean architecture,
+                        and effective Git workflows.</p>
+                    <p>My expertise lies in building scalable, maintainable, and high-performance applications, as well
+                        as providing post-launch support through continuous updates and optimization based on user
+                        feedback.</p>
+
+                </div>
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <h3>4+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>25M+</h3>
+                        <p>Users Scaled</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>BS</h3>
+                        <p>Computer Science</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- Card 1: Unity Engine -->
+                <div class="skill-card">
+                    <div class="skill-icon">🎮</div>
+                    <h3>Unity Engine</h3>
+                    <p class="skill-desc">3D/2D Game Development</p>
+                    <div class="skill-tags-mini">
+                        <span>3D & 2D</span>
+                        <span>Addressable</span>
+                        <span>Optimization</span>
+                        <span>URP/HDRP</span>
+                        <span>VFX Graph</span>
+                        <span>Physics</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Programming -->
+                <div class="skill-card">
+                    <div class="skill-icon">💻</div>
+                    <h3>Programming</h3>
+                    <p class="skill-desc">Clean & Scalable Code</p>
+                    <div class="skill-tags-mini">
+                        <span>C#</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                        <span>SOLID</span>
+                        <span>Design Patterns</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Multiplayer -->
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Multiplayer</h3>
+                    <p class="skill-desc">Real-time Networking</p>
+                    <div class="skill-tags-mini">
+                        <span>Photon</span>
+                        <span>WebSocket</span>
+                        <span>Rest APIs</span>
+                        <span>Matchmaking</span>
+                    </div>
+                </div>
+
+                <!-- Card 4: XR / VR -->
+                <div class="skill-card">
+                    <div class="skill-icon">🥽</div>
+                    <h3>XR Development</h3>
+                    <p class="skill-desc">Immersive Experiences</p>
+                    <div class="skill-tags-mini">
+                        <span>Oculus SDK</span>
+                        <span>OpenXR</span>
+                        <span>VR Interaction</span>
+                    </div>
+                </div>
+
+                <!-- Card 5: Tools & Ops -->
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Tools & DevOps</h3>
+                    <p class="skill-desc">Pipeline Automation</p>
+                    <div class="skill-tags-mini">
+                        <span>Git</span>
+                        <span>Proxima Inspector</span>
+                        <span>AWS</span>
+                        <span>CI/CD Pipeline</span>
+                        <span>GameDriver</span>
+                        <span>Odin Inspector</span>
+                    </div>
+                </div>
+
+                <!-- Card 6: AI & APIs -->
+                <div class="skill-card">
+                    <div class="skill-icon">🤖</div>
+                    <h3>AI & APIs</h3>
+                    <p class="skill-desc">Intelligence Integration</p>
+                    <div class="skill-tags-mini">
+                        <span>ConvAI</span>
+                        <span>REST APIs</span>
+                        <span>Photo/Video Booth</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section Moved Below Projects -->
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Selected Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <a href="boddle-game.html" class="project-card reveal"
+                    style="text-decoration: none; color: inherit; display: block;">
+                    <div class="project-image">
+                        <img src="assets/boddle-game.png" alt="Boddle Learning Game" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>Boddle Learning Game</h3>
+                        <p>Interactive 3D educational game for K-6. Focused on Arcade mechanics, Character
+                            Customization, Inventory, and VFX.</p>
+                        <div class="project-tags">
+                            <span>Unity3D</span>
+                            <span>C#</span>
+                            <span>AWS</span>
+                            <span>WebGL/Mobile</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <!-- Project 2 -->
+                <a href="ar-vr-games.html" class="project-card reveal delay-1"
+                    style="text-decoration: none; color: inherit; display: block;">
+                    <div class="project-image">
+                        <img src="assets/vr-ar-games.png" alt="VR/AR Games" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>VR/AR Games</h3>
+                        <p>A collection of immersive virtual and augmented reality experiences. Includes sports
+                            simulations, training modules, and interactive environments built for Oculus and mobile AR.
+                        </p>
+                        <div class="project-tags">
+                            <span>Unity3D</span>
+                            <span>VR (Oculus)</span>
+                            <span>AR Foundation</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a href="puzzle-battle.html" class="project-card reveal delay-2"
+                    style="text-decoration: none; color: inherit; display: block;">
+                    <div class="project-image">
+                        <img src="assets/puzzle-battle.png" alt="Puzzle Battle Multiplayer" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>Puzzle Battle Multiplayer</h3>
+                        <p>Multiplayer match-3 battle game where math skills power attacks. Features team building, PvP,
+                            and AI adventures.</p>
+                        <div class="project-tags">
+                            <span>Unity3D</span>
+                            <span>Multiplayer</span>
+                            <span>Match-3</span>
+                            <span>EdTech</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a href="racer-game.html" class="project-card reveal delay-3"
+                    style="text-decoration: none; color: inherit; display: block;">
+                    <div class="project-image">
+                        <img src="assets/racer-game.png" alt="Multiplayer Racing Game" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>Multiplayer Racing Game</h3>
+                        <p>Interactive racing game fueling math fluency. Compete in Grand Prix or Classroom races,
+                            customizing vehicles and mastering facts to win.</p>
+                        <div class="project-tags">
+                            <span>Unity3D</span>
+                            <span>Multiplayer</span>
+                            <span>Racing</span>
+                            <span>Logic</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 5 -->
+                <a href="arcade-game.html" class="project-card reveal delay-3"
+                    style="text-decoration: none; color: inherit; display: block;">
+                    <div class="project-image">
+                        <img src="assets/arcade-game.png" alt="Arcade Game Collection" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>Arcade Game Collection</h3>
+                        <p>A collection of interactive mini-games where students play to reinforce learning. Features
+                            games like Boddle Blast & Hot Hoops with global leaderboards.</p>
+                        <div class="project-tags">
+                            <span>Unity3D</span>
+                            <span>Mini-Games</span>
+                            <span>Arcade</span>
+                            <span>Leaderboards</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 6 -->
+                <article class="project-card reveal delay-3">
+                    <div class="project-image">
+                        <img src="assets/automation-tools.png" alt="Automated Asset Management" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>Automated Asset Management & Workflow Tools</h3>
+                        <p>Editor tools designed to streamline data ingestion, asset preparation, and configuration
+                            management for scalable game content.</p>
+                        <div class="project-tags">
+                            <span>Unity Editor</span>
+                            <span>Automation</span>
+                            <span>Asset Management</span>
+                            <span>Tools</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title reveal">Experience</h2>
+            <div class="timeline reveal">
+                <!-- Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-date">04/2021 – Present</div>
+                    <div class="timeline-content">
+                        <h3>Game Developer</h3>
+                        <span class="company">Boddle Learning (USA, Remote)</span>
+                        <p>Led technical development and scaling of a 3D educational game, growing the user base from
+                            50k to over 25 million.</p>
+                        <ul>
+                            <li>Revitalized core Arcade game loop & adaptive learning features.</li>
+                            <li>Engineered real-time PVP & multiplayer mechanics (low-latency).</li>
+                            <li>Implemented Addressable Asset Management & optimization.</li>
+                            <li>Created item automation pipelines & GameDriver testing framework.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-date">12/2020 – 03/2021</div>
+                    <div class="timeline-content">
+                        <h3>Game Developer</h3>
+                        <span class="company">OZI Technology (Lahore, Pakistan)</span>
+                        <ul>
+                            <li>Integrated Realistic Car Controller, Invector TPC, and Traffic Systems.</li>
+                            <li>Engineered immersive gameplay balancing physics and realism.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <p class="contact-text">Based in Dubai. Always open to discussing new opportunities or technical
+                        challenges.</p>
+                    <a href="mailto:samiullah.waqas1@gmail.com" class="contact-email">samiullah.waqas1@gmail.com</a>
+                    <p class="contact-phone">+971 52 290 5507</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/samiullah-waqas-808aa318b/" aria-label="LinkedIn"
+                            target="_blank" class="social-btn-wide">LinkedIn</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell me about your project" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Samiullah Waqas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/background.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
